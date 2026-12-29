@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Awesome Blood" width="100%">
-
-  <h1>Awesome Blood</h1>
+  <h1>
+    <img src="assets/banner.svg" alt="Awesome Blood" width="100%">
+  </h1>
 
   <p>A curated list of awesome projects, libraries, tools and resources for the <a href="https://github.com/anomalyco/blood">Blood programming language</a> by Anomaly.</p>
 
