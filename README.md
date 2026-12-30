@@ -52,6 +52,7 @@ Blood is a general-purpose programming language that compiles to native code and
 ## Projects
 
 - [Blood Apps](https://github.com/anomalyco/blood/tree/dev/apps) - Official command-line tools written in Blood, including search, file finding and CSV utilities.
+- [Blood Engine](https://github.com/4cecoder/bloodengine) - Early-stage 3D game engine for Apple silicon Macs, with rollback netcode, physics, cloth, crowds of animated people and a walkable seaside Rio town.
 - [Drawcula](https://github.com/FrancescoXX/drawcula) - Turns code snippets into animated videos and renders scenes written in Blood to WebAssembly.
 - [Transfuse](https://github.com/s-kris/transfuse) - API client for macOS, Windows and Linux that imports Postman and Bruno collections.
 - [bloodmotion](https://github.com/bikinmotion/bloodmotion) - Renders HTML, CSS and SVG animations to video or GIF from the command line without a browser.
