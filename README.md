@@ -69,6 +69,8 @@ Blood is a general-purpose programming language that compiles to native code and
 - [blood-aws](https://github.com/guizmaii-opensource/blood-aws) - Unofficial AWS SDK with clients generated from AWS Smithy models.
 - [Restate SDK for Blood](https://github.com/MohamedBassem/restate-sdk-blood) - Write Restate services, virtual objects and workflows in Blood.
 - [blood-contrib](https://github.com/yuseferi/blood-contrib) - Collection of community packages that accepts outside pull requests.
+- [blood-bson](https://github.com/hoarddb/blood-bson) - BSON codec with no dependencies beyond the standard library.
+- [blood-xxhash](https://github.com/hoarddb/blood-xxhash) - Seeded xxHash64 with one-shot and streaming hashing, for non-cryptographic use.
 
 ## Tools
 
