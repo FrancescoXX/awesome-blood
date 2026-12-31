@@ -48,6 +48,7 @@ Blood is a general-purpose programming language that compiles to native code and
 - [What Is the Blood Programming Language?](https://www.abdulqudoos.dev/blog/what-is-blood-programming-language) - Beginner's introduction to how Blood works, how to install it and whether to learn it now.
 - [Blood: the new programming language from the OpenCode team](https://szyosip.com/blog/blood-programming-language) - Overview of Blood, its performance and its setup.
 - [Blood for coding agents](https://github.com/anomalyco/blood/blob/dev/skills/blood/SKILL.md) - Official instructions that help coding agents write Blood.
+- [Everyday scripts for beginners](https://github.com/drunk-kraken/everyday-scripts-for-beginners?utm_source=francescoxx-awesome-blood&utm_medium=awesome-list&utm_campaign=blood-ene&utm_content=sub-04) - Beginner script templates for everyday tasks such as renaming photos, organizing downloads and counting words, checked with Blood 0.0.28.
 
 ## Projects
 
