@@ -57,6 +57,7 @@ Blood is a general-purpose programming language that compiles to native code and
 - [bloodmotion](https://github.com/bikinmotion/bloodmotion) - Renders HTML, CSS and SVG animations to video or GIF from the command line without a browser.
 - [llama.blood](https://github.com/Heman10x-NGU/llama.blood) - LLM inference engine written in Blood for Apple Metal and NVIDIA CUDA.
 - [Blood Discord Bot](https://github.com/anomalyco/blood-discord-bot) - MCP server for the Discord REST API, written in Blood.
+- [DropGoblin](https://github.com/Bnickbr/DropGoblin) - System tray app for Windows and Linux that tells you when paid games become free to keep, built with Blood 0.0.28.
 
 ## Libraries
 
