@@ -69,6 +69,7 @@ Blood is a general-purpose programming language that compiles to native code and
 - [blood-aws](https://github.com/guizmaii-opensource/blood-aws) - Unofficial AWS SDK with clients generated from AWS Smithy models.
 - [Restate SDK for Blood](https://github.com/MohamedBassem/restate-sdk-blood) - Write Restate services, virtual objects and workflows in Blood.
 - [blood-contrib](https://github.com/yuseferi/blood-contrib) - Collection of community packages that accepts outside pull requests.
+- [Heme (useCallback)](https://github.com/useCallback/heme) - Machine learning library: tensors and autograd, LLM training and LoRA fine-tuning, CPU inference with an OpenAI-compatible server, safetensors/GGUF/ONNX, tokenizers and DataFrames. Targets Blood 0.0.28.
 
 ## Tools
 
